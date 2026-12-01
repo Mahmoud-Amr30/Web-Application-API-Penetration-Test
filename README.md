@@ -45,7 +45,6 @@ The team will build a local DVWA lab with Docker Compose, map the application an
 | Mohamed Monir Mahmoud | [@mohamedmonir375-hue](https://github.com/mohamedmonir375-hue) |
 | Seifeldin Shady Abdelsalam | [@Seifeldinshady](https://github.com/Seifeldinshady) |
 | Sondos Ali Abdelaziz | [@sondosali-51](https://github.com/sondosali-51) |
-| Sondos | Full name and GitHub profile pending |
 
 No final task ownership is implied by this roster. Assign owners and reviewers in GitHub Issues / Projects.
 
