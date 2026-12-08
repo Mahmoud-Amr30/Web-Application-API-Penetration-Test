@@ -151,19 +151,19 @@ The screenshots below are presented in the exact order they occur in the origina
 
 *The HTTP History lists the earlier script-tag request (marked "Edited", returning HTTP 200\) and the image-onerror request; the highlighted row's Request panel shows the Cookie header containing security=medium together with the image payload, with the Response panel returning HTTP/1.1 200 OK.*
 
-![Image 16](image16.png)
+![Image 16](16.png)
 
 **Image 17: Zoomed Raw Request (Medium Level)**
 
 *A magnified view of the request confirms the Cookie header value security=medium and the Referer header pointing back to the earlier script-tag attempt, showing the two tests occurred in the same session.*
 
-![Image 17](image17.png)
+![Image 17](17.png)
 
 **Image 18: Zoomed Raw Response Headers (Medium Level)**
 
 *A magnified view of the response shows HTTP/1.1 200 OK with the standard DVWA response headers and page title.*
 
-![Image 18](image18.png)
+![Image 18](18.png)
 
 ## **5.3 High Security Level**
 
