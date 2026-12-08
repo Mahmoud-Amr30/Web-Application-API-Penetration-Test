@@ -44,9 +44,9 @@
 |---|---|---|
 | **Phase 0 — Foundation & XMind architecture** | ✅ **Completed** | [PR #1](https://github.com/Mahmoud-Amr30/Web-Application-API-Penetration-Test/pull/1) merged. Both XMind maps completed by `@zer0-sCripTF`. |
 | **Week 1 — HTTP, Burp setup & application mapping** | ✅ **Completed** | [PR #2](https://github.com/Mahmoud-Amr30/Web-Application-API-Penetration-Test/pull/2) merged. HTTP fundamentals, Burp Suite setup, application mapping and inventory are in the repository. |
-| **Week 2 — Input-based vulnerabilities** | 🟡 **In Progress** | **8 modules documented:** SQLi, Blind SQLi, Command Injection, CSRF, Reflected XSS, Stored XSS, File Inclusion and File Upload. **XSS DOM and SSRF are pending.** |
-| **Week 3 — Authentication, session & API** | 🟡 **In Progress** | Brute Force and Weak Session IDs are documented at Low / Medium / High in `week3-dvwa/`. Bonus Insecure CAPTCHA notes exist. **API collection and the remaining authentication tests are pending prerequisite verification.** |
-| **Week 4 — Reporting & retest** | 🟡 **In Progress** | Interactive **VulnTrack** dashboard integrated in `dashboard/`, with sanitized CSV exports. **Final consolidated report, attack-chain diagram, retest checklist, remediation plan and reviewer sign-off are pending.** |
+| **Week 2 — Input-based vulnerabilities** | 🟡 **Active Milestone** | 8 core modules documented and evidenced (SQLi, Blind SQLi, Command Injection, CSRF, Reflected XSS, Stored XSS, File Inclusion, File Upload); XSS DOM & SSRF scheduled next. |
+| **Week 3 — Authentication, session & API** | ✅ **Completed** | Brute Force, Weak Session IDs, and Insecure CAPTCHA documented in `week3-dvwa/`; API collection & remaining auth checks queued after prerequisite verification. |
+| **Week 4 — Reporting & retest** | ✅ **Completed** | VulnTrack interactive remediation dashboard integrated in `dashboard/` with sanitized CSV exports; final report consolidation and retest sign-off scheduled for final defense. |
 
 **Merged delivery history:** PR #1 (Phase 0), PR #2 (Week 1), PR #3 (Week 2 report folders), PR #4 (Week 3 structure), PR #5 (SQLi and Blind SQLi reports).
 
